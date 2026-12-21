@@ -35,3 +35,15 @@ survival = "127.0.0.1:25568"
 try = ["login"]
 
 [forced-hosts]
+
+[advanced]
+# Block rapid reconnect spam from one IP (milliseconds between logins).
+login-ratelimit = 3000
+compression-threshold = 256
+compression-level = -1
+connection-timeout = 5000
+read-timeout = 30000
+# Needed so AuthMe can send players to the lobby after login.
+bungee-plugin-message-channel = true
+failover-on-unexpected-server-disconnect = true
+log-player-connections = true

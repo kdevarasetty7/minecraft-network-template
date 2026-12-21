@@ -44,3 +44,7 @@ proxy/
 login/
 lobby/
 survival/
+
+# Local settings and caches created by the scripts
+network.conf
+.jar-cache/

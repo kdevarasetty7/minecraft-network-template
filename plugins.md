@@ -15,14 +15,14 @@ Before installing, check that each plugin supports your Minecraft version (26.3 
 | EaglerXRewind | Eaglercraft 1.5.2 support | Optional |
 | EaglerMOTD | Animated MOTD for Eaglercraft | Optional |
 | EaglerWeb | Host files/website from the server address | Optional |
-| LuckPerms (Velocity) | Block `/server`, staff permissions on the proxy | Strongly recommended |
+| LuckPerms (Velocity) | Block `/server` so nobody skips the login (see `luckperms-commands.txt`) | Strongly recommended |
 | SkinsRestorer | Skins for cracked players | Recommended |
 
 ## Login (`login/plugins/`)
 
 | Plugin | Purpose |
 |--------|---------|
-| AuthMe Reloaded | `/register` and `/login`. Required for cracked players. |
+| AuthMe Reloaded | `/register` and `/login`. Required for cracked players. Settings: `authme-recommended.yml` |
 
 ## Lobby (`lobby/plugins/`)
 

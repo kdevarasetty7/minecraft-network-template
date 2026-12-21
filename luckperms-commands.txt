@@ -1,0 +1,22 @@
+LuckPerms setup for this network (run in the Velocity console or in game as an op)
+=================================================================================
+
+LuckPerms must be installed on the PROXY (the Velocity version). On Velocity the command is /lpv.
+
+1. Block /server for everyone (stops players skipping the login by typing /server lobby):
+
+   lpv group default permission set velocity.command.server false
+
+2. Do NOT give /server to staff by username.
+   On a cracked network anyone can join as your admin's name. If a username has proxy permissions,
+   an attacker could use them before logging in. Keep proxy permissions locked for everyone.
+   To test a server, temporarily allow it for yourself, test, then remove it:
+
+   lpv user YourName permission set velocity.command.server true
+   lpv user YourName permission unset velocity.command.server
+
+3. Players move between servers with a menu, NPC or portal plugin on the lobby, not with /server.
+
+4. On the backend servers (lobby, survival, ...) install LuckPerms too and set ranks there.
+   Ranks on cracked servers are tied to usernames, so only give high ranks to accounts
+   with a strong AuthMe password, and never reuse a staff name for a public account.

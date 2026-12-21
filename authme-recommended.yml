@@ -1,0 +1,25 @@
+# Recommended AuthMe settings for this network.
+# Merge these into login/plugins/AuthMe/config.yml (start the login server once first so the file exists).
+# Key names are from AuthMe 5.6.x. If your version differs, keep the existing structure and only change the values.
+
+settings:
+  sessions:
+    # Sessions let someone skip /login from the same IP. On a cracked server keep this off.
+    enabled: false
+  restrictions:
+    # Kick players who do not log in within this many seconds.
+    timeout: 60
+    # Players cannot chat before logging in.
+    allowChat: false
+    # Same account cannot be online twice.
+    ForceSingleSession: true
+    # Accounts that can be registered per IP.
+    maxRegPerIp: 3
+
+security:
+  passwordHash: BCRYPT
+
+# Send players to the lobby right after they log in (needs bungee-plugin-message-channel = true in velocity.toml, already set).
+Hooks:
+  bungeecord: true
+  sendPlayerTo: 'lobby'
