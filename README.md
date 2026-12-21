@@ -1,6 +1,6 @@
 # Minecraft Network Template
 
-**Launch a full Minecraft network in minutes.** Velocity proxy, login server, lobby and survival, with room for bedwars, events or anything else. Works for cracked Java players, Java 1.8.9 to 26.3, and Eaglercraft (browser players).
+**Launch a full Minecraft network in minutes.** Velocity proxy, login server, lobby and survival, with room for bedwars, events or anything else. Works for cracked Java players, Java 1.8.9 to 26.3, and Eaglercraft (browser players). Looking for testers.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Minecraft: 1.8.9 to 26.3](https://img.shields.io/badge/minecraft-1.8.9%20to%2026.3-blue) ![Eaglercraft supported](https://img.shields.io/badge/eaglercraft-supported-orange)
 
